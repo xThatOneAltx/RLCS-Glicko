@@ -23,7 +23,7 @@
   {"name": "Twisted Minds", "players": ["trk511", "Nwpo", "Ghaazi"], "rating": 1952, "color": "green", "logo": "logos/TWIS.png"},
   {"name": "Team Falcons", "players": ["Rw9", "Kiileerrz", "dralii"], "rating": 2101, "color": "green", "logo": "logos/FLCN.png"},
   {"name": "5Head", "players": ["Abdullah", "M7md", "DrKnown"], "rating": 1836, "color": "green", "logo": "logos/5H.png"},
-  {"name": "NOT", "players": ["Nush", "Trook", "ops"], "rating": 1851, "color": "green", "logo": "logos/DEFAULT.png"},
+  {"name": "Team Vision", "players": ["Nush", "Trook", "ops"], "rating": 1851, "color": "green", "logo": "logos/VIS.png"},
   {"name": "Team X", "players": ["Suspect", "T7LM", "Twiz"], "rating": 1715, "color": "green", "logo": "logos/TX.png"},
   {"name": "MENA", "players": ["Placeholder", "Placeholder", "Placeholder"], "rating": 1000, "color": "green", "logo": "logos/DEFAULT.png"},
   
