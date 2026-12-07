@@ -57,11 +57,11 @@
   { "name": "Fever", "rating": 149.65, "team": "PWR", "country": "au", "liquipedia": "https://liquipedia.net/rocketleague/Fever" },
   { "name": "accro", "rating": 167.73, "team": "Man City Esports", "country": "gb", "liquipedia": "https://liquipedia.net/rocketleague/Accro" },
   { "name": "ejby", "rating": 159.79, "team": "Ikkaku", "country": "dk", "liquipedia": "https://liquipedia.net/rocketleague/Ejby" },
-  { "name": "ops", "rating": 164.15, "team": "NOT", "country": "sa", "liquipedia": "https://liquipedia.net/rocketleague/Ops" },
+  { "name": "ops", "rating": 164.15, "team": "Team Vision", "country": "sa", "liquipedia": "https://liquipedia.net/rocketleague/Ops" },
   { "name": "kv1", "rating": 164.42, "team": "FURIA", "country": "br", "liquipedia": "https://liquipedia.net/rocketleague/kv1" },
   { "name": "mtzr", "rating": 166.21, "team": "Geekay Esports", "country": "fr", "liquipedia": "https://liquipedia.net/rocketleague/mtzr" },
-  { "name": "Nush", "rating": 163.30, "team": "NOT", "country": "sa", "liquipedia": "https://liquipedia.net/rocketleague/Nush" },
-  { "name": "Trook", "rating": 165.38, "team": "NOT", "country": "sa", "liquipedia": "https://liquipedia.net/rocketleague/Trook" },
+  { "name": "Nush", "rating": 163.30, "team": "Team Vision", "country": "sa", "liquipedia": "https://liquipedia.net/rocketleague/Nush" },
+  { "name": "Trook", "rating": 165.38, "team": "Team Vision", "country": "sa", "liquipedia": "https://liquipedia.net/rocketleague/Trook" },
   { "name": "Tox", "rating": 162.89, "team": "BIG Clan", "country": "de", "liquipedia": "https://liquipedia.net/rocketleague/Tox" },
   { "name": "Osaft", "rating": 162.18, "team": "BIG Clan", "country": "de", "liquipedia": "https://liquipedia.net/rocketleague/osaft" }
 ]
