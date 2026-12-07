@@ -14,5 +14,5 @@
   {"name": "osaft", "players": ["osaft"], "rating": 1916, "team": "Big Clan", "country": "de", "color": "blue", "logo": "logos/BIG.png"},
   {"name": "trk511", "players": ["trk511"], "rating": 1918, "team": "Twisted Minds", "country": "sa", "color": "green", "logo": "logos/TWIS.png"},
   {"name": "swiftt.", "players": ["swiftt."], "rating": 1857, "team": "FURIA", "country": "br", "color": "yellow", "logo": "logos/FUR.png"},
-  {"name": "Nush", "players": ["Nush"], "rating": 1870, "team": "DEFAULT", "country": "sa", "color": "green", "logo": "logos/DEFAULT.png"}
+  {"name": "Nush", "players": ["Nush"], "rating": 1870, "team": "Team Vision", "country": "sa", "color": "green", "logo": "logos/VIS.png"}
 ]
