@@ -2,49 +2,49 @@
   {
     "name": "Europe",
     "shortName": "EU",
-    "rating": 1781,
+    "rating": 1800,
     "logo": "logos/EU.png",
     "color": "blue"
   },
   {
     "name": "North America",
     "shortName": "NA",
-    "rating": 1709,
+    "rating": 1699,
     "logo": "logos/NA.png",
     "color": "red"
   },
   {
     "name": "Middle East & North Africa",
     "shortName": "MENA",
-    "rating": 1640,
+    "rating": 1634,
     "logo": "logos/MENA.png",
     "color": "green"
   },
   {
     "name": "South America",
     "shortName": "SAM",
-    "rating": 1493,
+    "rating": 1492,
     "logo": "logos/SAM.png",
     "color": "yellow"
   },
   {
     "name": "Oceania",
     "shortName": "OCE",
-    "rating": 1331,
+    "rating": 1308,
     "logo": "logos/OCE.png",
     "color": "magenta"
   },
   {
     "name": "Asia-Pacific",
     "shortName": "APAC",
-    "rating": 1198,
+    "rating": 1235,
     "logo": "logos/APAC.png",
     "color": "cyan"
   },
   {
     "name": "Sub-Saharan Africa",
     "shortName": "SSA",
-    "rating": 957,
+    "rating": 920,
     "logo": "logos/SSA.png",
     "color": "black"
   }
