@@ -6,7 +6,7 @@
   {"name": "Ninjas in Pyjamas", "players": ["stizzy", "prozy", "crr"], "rating": 1852, "color": "blue", "logo": "logos/NIP.png"},
   {"name": "Geekay Esports", "players": ["mtzr", "Seikoo", "juicy"], "rating": 1946, "color": "blue", "logo": "logos/GK.png"},
   {"name": "All Gamers Global", "players": ["Archie", "Joyo", "oaly."], "rating": 1896, "color": "blue", "logo": "logos/AGAL.png"},
-  {"name": "Team Heretics", "players": ["AtomiK", "ajg", "DORITO"], "rating": 1791, "color": "blue", "logo": "logos/HER.png"},
+  {"name": "Team Heretics", "players": ["AtomiK", "ajg", "DORITO"], "rating": 1763, "color": "blue", "logo": "logos/HER.png"},
   {"name": "BIG Clan", "players": ["Tox", "osaft", "Nico"], "rating": 1823, "color": "blue", "logo": "logos/BIG.png"},
   {"name": "Radosin Corp", "players": ["Mozzarella", "Radosin", "ejby"], "rating": 1786, "color": "blue", "logo": "logos/DEFAULT.png"},
   {"name": "Ikkaku", "players": ["ExoTiiK", "yujin", "Rezears"], "rating": 1850, "color": "blue", "logo": "logos/DEFAULT.png"},
@@ -33,7 +33,7 @@
   {"name": "FaZe Clan", "players": ["Lostt.", "Bemmz", "crn"], "rating": 1724, "color": "yellow", "logo": "logos/FAZE.png"},
 
   {"name": "Wildcard", "players": ["bananahead", "Caleb", "hntr"], "rating": 1688, "color": "magenta", "logo": "logos/WC.png"},
-  {"name": "PWR", "players": ["gus", "Fever", "Fibérr"], "rating": 1712, "color": "magenta", "logo": "logos/PWR.png"},
+  {"name": "PWR", "players": ["gus", "Fever", "Fibérr"], "rating": 1768, "color": "magenta", "logo": "logos/PWR.png"},
 
   {"name": "Wolves Esports", "players": ["Sphinx", "Catalysm", "Kevin"], "rating": 1679, "color": "cyan", "logo": "logos/WLV.png"}
 ]
