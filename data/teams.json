@@ -4,7 +4,7 @@
   {"name": "Gentle Mates", "players": ["zen", "Vatira", "Atow."], "rating": 2108, "color": "blue", "logo": "logos/M8.png"},
   {"name": "Man City Esports", "players": ["TempoH", "accro", "rise."], "rating": 1753, "color": "blue", "logo": "logos/MC.png"},
   {"name": "Ninjas in Pyjamas", "players": ["stizzy", "prozy", "crr"], "rating": 1852, "color": "blue", "logo": "logos/NIP.png"},
-  {"name": "Geekay Esports", "players": ["mtzr", "Seikoo", "juicy"], "rating": 1946, "color": "blue", "logo": "logos/GK.png"},
+  {"name": "Geekay Esports", "players": ["mtzr", "Seikoo", "juicy"], "rating": 1921, "color": "blue", "logo": "logos/GK.png"},
   {"name": "All Gamers Global", "players": ["Archie", "Joyo", "oaly."], "rating": 1896, "color": "blue", "logo": "logos/AGAL.png"},
   {"name": "Team Heretics", "players": ["AtomiK", "ajg", "DORITO"], "rating": 1763, "color": "blue", "logo": "logos/HER.png"},
   {"name": "BIG Clan", "players": ["Tox", "osaft", "Nico"], "rating": 1823, "color": "blue", "logo": "logos/BIG.png"},
@@ -13,7 +13,7 @@
   {"name": "EU", "players": ["Placeholder", "Placeholder", "Placeholder"], "rating": 1000, "color": "blue", "logo": "logos/DEFAULT.png"},
   
   {"name": "NRG", "players": ["Wahvey", "frosty", "2Piece"], "rating": 1832, "color": "red", "logo": "logos/NRG.png"},
-  {"name": "Spacestation Gaming", "players": ["reveal", "solar", "zach"], "rating": 1906, "color": "red", "logo": "logos/SSG.png"},
+  {"name": "Spacestation Gaming", "players": ["reveal", "solar", "zach"], "rating": 1949, "color": "red", "logo": "logos/SSG.png"},
   {"name": "Shopify Rebellion", "players": ["Firstkiller", "Daniel", "Atomic"], "rating": 2014, "color": "red", "logo": "logos/SR.png"},
   {"name": "M80", "players": ["Motta", "Joreuz", "DRUFINHO"], "rating": 1827, "color": "red", "logo": "logos/M80.png"},
   {"name": "FUT Esports", "players": ["Lj", "jstn.", "CHEESE."], "rating": 1879, "color": "red", "logo": "logos/FUT.png"},
