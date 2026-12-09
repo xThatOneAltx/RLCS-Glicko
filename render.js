@@ -66,8 +66,8 @@ function flagUrl(countryCode) {
   return `https://flagcdn.com/w40/${String(countryCode).toLowerCase()}.png`;
 }
 
-const TEAMS_LAST_UPDATED = "November 24, The Chalked Rank Finals";
-const PLAYERS_LAST_UPDATED = "November 22, 2026";
+const TEAMS_LAST_UPDATED = "December 9th, 6:50pm ET";
+const PLAYERS_LAST_UPDATED = "December 9th, 6:50pm ET";
 
 function setLastUpdated() {
   const t = document.getElementById("teams-updated");
