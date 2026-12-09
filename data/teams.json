@@ -14,13 +14,13 @@
   
   {"name": "NRG", "players": ["Wahvey", "frosty", "2Piece"], "rating": 1854, "color": "red", "logo": "logos/NRG.png"},
   {"name": "Spacestation Gaming", "players": ["reveal", "solar", "zach"], "rating": 1949, "color": "red", "logo": "logos/SSG.png"},
-  {"name": "Shopify Rebellion", "players": ["Firstkiller", "Daniel", "Atomic"], "rating": 2014, "color": "red", "logo": "logos/SR.png"},
+  {"name": "Shopify Rebellion", "players": ["Firstkiller", "Daniel", "Atomic"], "rating": 1955, "color": "red", "logo": "logos/SR.png"},
   {"name": "M80", "players": ["Motta", "Joreuz", "DRUFINHO"], "rating": 1834, "color": "red", "logo": "logos/M80.png"},
   {"name": "FUT Esports", "players": ["Lj", "jstn.", "CHEESE."], "rating": 1861, "color": "red", "logo": "logos/FUT.png"},
   {"name": "Next2Nu Esports", "players": ["PNDH", "majicbear", "Evoh"], "rating": 1689, "color": "red", "logo": "logos/N2N.png"},
   {"name": "Gen.G Mobil1 Racing", "players": ["BeastMode", "tawk", "Chronic"], "rating": 1953, "color": "red", "logo": "logos/GENG.png"},
 
-  {"name": "Twisted Minds", "players": ["trk511", "Nwpo", "Ghaazi"], "rating": 1950, "color": "green", "logo": "logos/TWIS.png"},
+  {"name": "Twisted Minds", "players": ["trk511", "Nwpo", "Ghaazi"], "rating": 1997, "color": "green", "logo": "logos/TWIS.png"},
   {"name": "Team Falcons", "players": ["Rw9", "Kiileerrz", "dralii"], "rating": 2101, "color": "green", "logo": "logos/FLCN.png"},
   {"name": "5Head", "players": ["Abdullah", "M7md", "DrKnown"], "rating": 1819, "color": "green", "logo": "logos/5H.png"},
   {"name": "Team Vision", "players": ["Nush", "Trook", "ops"], "rating": 1851, "color": "green", "logo": "logos/VIS.png"},
