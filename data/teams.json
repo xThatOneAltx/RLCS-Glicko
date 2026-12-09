@@ -18,12 +18,12 @@
   {"name": "M80", "players": ["Motta", "Joreuz", "DRUFINHO"], "rating": 1834, "color": "red", "logo": "logos/M80.png"},
   {"name": "FUT Esports", "players": ["Lj", "jstn.", "CHEESE."], "rating": 1879, "color": "red", "logo": "logos/FUT.png"},
   {"name": "Next2Nu Esports", "players": ["PNDH", "majicbear", "Evoh"], "rating": 1689, "color": "red", "logo": "logos/N2N.png"},
-  {"name": "Gen.G Mobil1 Racing", "players": ["BeastMode", "tawk", "Chronic"], "rating": 1936, "color": "red", "logo": "logos/GENG.png"},
+  {"name": "Gen.G Mobil1 Racing", "players": ["BeastMode", "tawk", "Chronic"], "rating": 1953, "color": "red", "logo": "logos/GENG.png"},
 
   {"name": "Twisted Minds", "players": ["trk511", "Nwpo", "Ghaazi"], "rating": 1950, "color": "green", "logo": "logos/TWIS.png"},
   {"name": "Team Falcons", "players": ["Rw9", "Kiileerrz", "dralii"], "rating": 2101, "color": "green", "logo": "logos/FLCN.png"},
-  {"name": "5Head", "players": ["Abdullah", "M7md", "DrKnown"], "rating": 1836, "color": "green", "logo": "logos/5H.png"},
-  {"name": "Team Vision", "players": ["Nush", "Trook", "ops"], "rating": 1859, "color": "green", "logo": "logos/VIS.png"},
+  {"name": "5Head", "players": ["Abdullah", "M7md", "DrKnown"], "rating": 1819, "color": "green", "logo": "logos/5H.png"},
+  {"name": "Team Vision", "players": ["Nush", "Trook", "ops"], "rating": 1851, "color": "green", "logo": "logos/VIS.png"},
   {"name": "Team X", "players": ["Suspect", "T7LM", "Twiz"], "rating": 1715, "color": "green", "logo": "logos/TX.png"},
   {"name": "MENA", "players": ["Placeholder", "Placeholder", "Placeholder"], "rating": 1000, "color": "green", "logo": "logos/DEFAULT.png"},
   
