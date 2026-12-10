@@ -1,9 +1,9 @@
 [
   {"name": "Karmine Corp", "players": ["M0nkey M00n", "bibbaba", "Reyyn"], "rating": 1702, "color": "blue", "logo": "logos/KC.png"},
   {"name": "Team Vitality", "players": ["Oski", "nass", "diaz"], "rating": 2025, "color": "blue", "logo": "logos/VIT.png"},
-  {"name": "Gentle Mates", "players": ["zen", "Vatira", "Atow."], "rating": 2108, "color": "blue", "logo": "logos/M8.png"},
+  {"name": "Gentle Mates", "players": ["zen", "Vatira", "Atow."], "rating": 2093, "color": "blue", "logo": "logos/M8.png"},
   {"name": "Man City Esports", "players": ["TempoH", "accro", "rise."], "rating": 1768, "color": "blue", "logo": "logos/MC.png"},
-  {"name": "Ninjas in Pyjamas", "players": ["stizzy", "prozy", "crr"], "rating": 1914, "color": "blue", "logo": "logos/NIP.png"},
+  {"name": "Ninjas in Pyjamas", "players": ["stizzy", "prozy", "crr"], "rating": 1918, "color": "blue", "logo": "logos/NIP.png"},
   {"name": "Geekay Esports", "players": ["mtzr", "Seikoo", "juicy"], "rating": 1909, "color": "blue", "logo": "logos/GK.png"},
   {"name": "All Gamers Global", "players": ["Archie", "Joyo", "oaly."], "rating": 1868, "color": "blue", "logo": "logos/AGAL.png"},
   {"name": "Team Heretics", "players": ["AtomiK", "ajg", "DORITO"], "rating": 1757, "color": "blue", "logo": "logos/HER.png"},
@@ -20,8 +20,8 @@
   {"name": "Next2Nu Esports", "players": ["PNDH", "majicbear", "Evoh"], "rating": 1687, "color": "red", "logo": "logos/N2N.png"},
   {"name": "Gen.G Mobil1 Racing", "players": ["BeastMode", "tawk", "Chronic"], "rating": 1955, "color": "red", "logo": "logos/GENG.png"},
 
-  {"name": "Twisted Minds", "players": ["trk511", "Nwpo", "Ghaazi"], "rating": 1986, "color": "green", "logo": "logos/TWIS.png"},
-  {"name": "Team Falcons", "players": ["Rw9", "Kiileerrz", "dralii"], "rating": 2101, "color": "green", "logo": "logos/FLCN.png"},
+  {"name": "Twisted Minds", "players": ["trk511", "Nwpo", "Ghaazi"], "rating": 1999, "color": "green", "logo": "logos/TWIS.png"},
+  {"name": "Team Falcons", "players": ["Rw9", "Kiileerrz", "dralii"], "rating": 2100, "color": "green", "logo": "logos/FLCN.png"},
   {"name": "5Head", "players": ["Abdullah", "M7md", "DrKnown"], "rating": 1826, "color": "green", "logo": "logos/5H.png"},
   {"name": "Team Vision", "players": ["Nush", "Trook", "ops"], "rating": 1860, "color": "green", "logo": "logos/VIS.png"},
   {"name": "Team X", "players": ["Suspect", "T7LM", "Twiz"], "rating": 1714, "color": "green", "logo": "logos/TX.png"},
