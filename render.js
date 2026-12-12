@@ -66,8 +66,8 @@ function flagUrl(countryCode) {
   return `https://flagcdn.com/w40/${String(countryCode).toLowerCase()}.png`;
 }
 
-const TEAMS_LAST_UPDATED = "December 11th, 12pm ET";
-const PLAYERS_LAST_UPDATED = "December 11th, 12pm ET";
+const TEAMS_LAST_UPDATED = "December 12th, 6pm ET";
+const PLAYERS_LAST_UPDATED = "December 12th, 6pm ET";
 
 function setLastUpdated() {
   const t = document.getElementById("teams-updated");
