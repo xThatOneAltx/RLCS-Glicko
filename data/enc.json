@@ -2,105 +2,105 @@
   {
     "country": "France",
     "countryCode": "fr",
-    "rating": 2067,
+    "rating": 2075,
     "color": "blue",
     "players": ["Vatira", "zen", "juicy"]
   },
   {
     "country": "Saudi Arabia",
     "countryCode": "sa",
-    "rating": 2061,
+    "rating": 2065,
     "color": "green",
     "players": ["Rw9", "Nwpo", "Kiileerrz"]
   },
   {
     "country": "United States",
     "countryCode": "us",
-    "rating": 2014,
+    "rating": 2024,
     "color": "red",
-    "players": ["Firstkiller", "Atomic", "Daniel"]
+    "players": ["Firstkiller", "BeastMode", "Daniel"]
   },
   {
     "country": "Netherlands",
     "countryCode": "nl",
-    "rating": 1838,
+    "rating": 1839,
     "color": "blue",
-    "players": ["Joreuz", "oaly.", "justuszzz"]
+    "players": ["Joreuz", "oaly.", "Mikeboy"]
   },
   {
     "country": "Belgium",
     "countryCode": "be",
-    "rating": 1872,
+    "rating": 1866,
     "color": "blue",
     "players": ["Atow.", "rysfox.", "Alpha54"]
   },
   {
     "country": "Brazil",
     "countryCode": "br",
-    "rating": 1895,
+    "rating": 1915,
     "color": "yellow",
     "players": ["swiftt.", "yANXNZ", "diaz"]
   },
   {
     "country": "United Kingdom",
     "countryCode": "gb",
-    "rating": 1877,
+    "rating": 1856,
     "color": "blue",
     "players": ["Archie", "Joyo", "accro"]
   },
   {
     "country": "Spain",
     "countryCode": "es",
-    "rating": 1890,
+    "rating": 1892,
     "color": "blue",
     "players": ["AtomiK", "crr", "stizzy"]
   },
   {
     "country": "Denmark",
     "countryCode": "dk",
-    "rating": 1779,
+    "rating": 1770,
     "color": "blue",
     "players": ["TempoH", "Nico", "ejby"]
   },
   {
     "country": "Canada",
     "countryCode": "ca",
-    "rating": 1839,
+    "rating": 1831,
     "color": "red",
     "players": ["reveal", "PNDH", "Tawk"]
   },
   {
     "country": "Australia",
     "countryCode": "au",
-    "rating": 1739,
+    "rating": 1754,
     "color": "magenta",
     "players": ["gus", "Fibérr", "bananahead"]
   },
   {
     "country": "Germany",
     "countryCode": "de",
-    "rating": 1832,
+    "rating": 1847,
     "color": "blue",
     "players": ["osaft", "Tox", "Rezears"]
   },
   {
     "country": "Italy",
     "countryCode": "it",
-    "rating": 1671,
+    "rating": 1706,
     "color": "blue",
     "players": ["Gramma", "Hyderr", "tms"]
   },
   {
     "country": "Morocco",
     "countryCode": "ma",
-    "rating": 1880,
+    "rating": 1862,
     "color": "green",
     "players": ["dralii", "AnoriQ", "nass"]
   },
   {
     "country": "Chile",
     "countryCode": "cl",
-    "rating": 1614,
+    "rating": 1621,
     "color": "yellow",
     "players": ["Reysbull", "pan", "nachosky"]
   },
