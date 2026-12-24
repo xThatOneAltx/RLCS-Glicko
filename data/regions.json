@@ -16,35 +16,35 @@
   {
     "name": "Middle East & North Africa",
     "shortName": "MENA",
-    "rating": 1653,
+    "rating": 1681,
     "logo": "logos/MENA.png",
     "color": "green"
   },
   {
     "name": "South America",
     "shortName": "SAM",
-    "rating": 1519,
+    "rating": 1521,
     "logo": "logos/SAM.png",
     "color": "yellow"
   },
   {
     "name": "Oceania",
     "shortName": "OCE",
-    "rating": 1326,
+    "rating": 1358,
     "logo": "logos/OCE.png",
     "color": "magenta"
   },
   {
     "name": "Asia-Pacific",
     "shortName": "APAC",
-    "rating": 1268,
+    "rating": 1266,
     "logo": "logos/APAC.png",
     "color": "cyan"
   },
   {
     "name": "Sub-Saharan Africa",
     "shortName": "SSA",
-    "rating": 971,
+    "rating": 1006,
     "logo": "logos/SSA.png",
     "color": "black"
   }
