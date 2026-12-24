@@ -5,7 +5,7 @@
   {"name": "Gentle Mates", "players": ["zen", "Vatira", "Atow."], "rating": 2168, "color": "blue", "logo": "logos/M8.png"},
   {"name": "Man City Esports", "players": ["TempoH", "accro", "rise."], "rating": 1731, "color": "blue", "logo": "logos/MC.png"},
   {"name": "Ninjas in Pyjamas", "players": ["stizzy", "prozy", "crr"], "rating": 1880, "color": "blue", "logo": "logos/NIP.png"},
-  {"name": "Geekay Esports", "players": ["mtzr", "Seikoo", "juicy"], "rating": 1875, "color": "blue", "logo": "logos/GK.png"},
+  {"name": "Geekay Esports", "players": ["mtzr", "Seikoo", "juicy"], "rating": 1885, "color": "blue", "logo": "logos/GK.png"},
   {"name": "All Gamers Global", "players": ["Archie", "Joyo", "oaly."], "rating": 1812, "color": "blue", "logo": "logos/AGAL.png"},
   {"name": "Team Heretics", "players": ["AtomiK", "ajg", "DORITO"], "rating": 1832, "color": "blue", "logo": "logos/HER.png"},
   {"name": "BIG Clan", "players": ["Tox", "osaft", "Nico"], "rating": 1809, "color": "blue", "logo": "logos/BIG.png"},
@@ -14,11 +14,11 @@
   {"name": "EU", "players": ["Placeholder", "Placeholder", "Placeholder"], "rating": 1000, "color": "blue", "logo": "logos/DEFAULT.png"},
   
   {"name": "Spacestation Gaming", "players": ["reveal", "solar", "zach"], "rating": 1867, "color": "red", "logo": "logos/SSG.png"},
-  {"name": "Shopify Rebellion", "players": ["Firstkiller", "Daniel", "Atomic"], "rating": 2006, "color": "red", "logo": "logos/SR.png"},
+  {"name": "Shopify Rebellion", "players": ["Firstkiller", "Daniel", "Atomic"], "rating": 2016, "color": "red", "logo": "logos/SR.png"},
   {"name": "M80", "players": ["Motta", "Joreuz", "DRUFINHO"], "rating": 1833, "color": "red", "logo": "logos/M80.png"},
   {"name": "FUT Esports", "players": ["Lj", "jstn.", "CHEESE."], "rating": 1849, "color": "red", "logo": "logos/FUT.png"},
   {"name": "Next2Nu Esports", "players": ["PNDH", "majicbear", "Evoh"], "rating": 1698, "color": "red", "logo": "logos/N2N.png"},
-  {"name": "Gen.G Mobil1 Racing", "players": ["BeastMode", "tawk", "Chronic"], "rating": 2012, "color": "red", "logo": "logos/GENG.png"},
+  {"name": "Gen.G Mobil1 Racing", "players": ["BeastMode", "tawk", "Chronic"], "rating": 2002, "color": "red", "logo": "logos/GENG.png"},
 
   {"name": "Twisted Minds", "players": ["trk511", "Nwpo", "Ghaazi"], "rating": 2057, "color": "green", "logo": "logos/TWIS.png"},
   {"name": "Team Falcons", "players": ["Rw9", "Kiileerrz", "dralii"], "rating": 2045, "color": "green", "logo": "logos/FLCN.png"},
