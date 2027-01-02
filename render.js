@@ -332,7 +332,7 @@ function renderENC(showRoster = false) {
 
   const sorted = [...encData]
     .sort((a, b) => b.rating - a.rating)
-    .slice(0, 15);
+    .slice(0, 16);
 
   const maxRating = sorted[0].rating;
 
