@@ -2,113 +2,113 @@
   {
     "country": "France",
     "countryCode": "fr",
-    "rating": 2075,
+    "rating": 2064,
     "color": "blue",
     "players": ["Vatira", "zen", "juicy"]
   },
   {
     "country": "Saudi Arabia",
     "countryCode": "sa",
-    "rating": 2065,
+    "rating": 2054,
     "color": "green",
     "players": ["Rw9", "Nwpo", "Kiileerrz"]
   },
   {
     "country": "United States",
     "countryCode": "us",
-    "rating": 2024,
+    "rating": 2016,
     "color": "red",
-    "players": ["Firstkiller", "BeastMode", "Daniel"]
+    "players": ["Firstkiller", "Atomic", "Daniel"]
   },
   {
     "country": "Netherlands",
     "countryCode": "nl",
-    "rating": 1839,
+    "rating": 1822,
     "color": "blue",
     "players": ["Joreuz", "oaly.", "justuszzz"]
   },
   {
-    "country": "Belgium",
-    "countryCode": "be",
-    "rating": 1866,
-    "color": "blue",
-    "players": ["Atow.", "rysfox.", "Alpha54"]
+    "country": "Oman",
+    "countryCode": "om",
+    "rating": 1312,
+    "color": "green",
+    "players": ["Abdullah", "Sultan.", "Lunix_"]
   },
   {
     "country": "Brazil",
     "countryCode": "br",
-    "rating": 1915,
+    "rating": 1893,
     "color": "yellow",
-    "players": ["swiftt.", "yANXNZ", "diaz"]
+    "players": ["swiftt.", "kv1", "diaz"]
   },
   {
-    "country": "United Kingdom",
-    "countryCode": "gb",
-    "rating": 1856,
+    "country": "England",
+    "countryCode": "gb-eng",
+    "rating": 1822,
     "color": "blue",
-    "players": ["Archie", "Joyo", "accro"]
+    "players": ["Archie", "Joyo", "Growlii"]
   },
   {
-    "country": "Spain",
-    "countryCode": "es",
-    "rating": 1892,
+    "country": "Czechia",
+    "countryCode": "cz",
+    "rating": 1502,
     "color": "blue",
-    "players": ["AtomiK", "crr", "stizzy"]
+    "players": ["sedou", "Aiipa", "syracks"]
   },
   {
-    "country": "Denmark",
-    "countryCode": "dk",
-    "rating": 1770,
-    "color": "blue",
-    "players": ["TempoH", "Nico", "ejby"]
+    "country": "South Africa",
+    "countryCode": "za",
+    "rating": 1410,
+    "color": "black",
+    "players": ["Snowyy", "2Die4", "gunz"]
   },
   {
-    "country": "Canada",
-    "countryCode": "ca",
-    "rating": 1831,
+    "country": "Puerto Rico",
+    "countryCode": "pr",
+    "rating": 1453,
     "color": "red",
-    "players": ["reveal", "PNDH", "Tawk"]
+    "players": ["mercii", "fade", "kiro"]
   },
   {
     "country": "Australia",
     "countryCode": "au",
-    "rating": 1754,
+    "rating": 1656,
     "color": "magenta",
-    "players": ["gus", "Fibérr", "bananahead"]
+    "players": ["hntr", "Fever", "Torsos"]
   },
   {
     "country": "Germany",
     "countryCode": "de",
-    "rating": 1847,
+    "rating": 1832,
     "color": "blue",
     "players": ["osaft", "Tox", "Rezears"]
   },
   {
     "country": "Italy",
     "countryCode": "it",
-    "rating": 1706,
+    "rating": 1660,
     "color": "blue",
     "players": ["Gramma", "Hyderr", "tms"]
   },
   {
     "country": "Morocco",
     "countryCode": "ma",
-    "rating": 1862,
+    "rating": 1869,
     "color": "green",
     "players": ["dralii", "AnoriQ", "nass"]
   },
   {
     "country": "Chile",
     "countryCode": "cl",
-    "rating": 1621,
+    "rating": 1632,
     "color": "yellow",
     "players": ["Reysbull", "pan", "nachosky"]
   },
   {
-    "country": "Kuwait",
-    "countryCode": "kw",
-    "rating": 1631,
+    "country": "Jordan",
+    "countryCode": "jo",
+    "rating": 1399,
     "color": "green",
-    "players": ["Naizak", "M7md", "lynx"]
+    "players": ["gatwan", "Bustanji", "jello"]
   }
 ]
